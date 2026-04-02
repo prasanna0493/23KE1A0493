@@ -30,19 +30,6 @@ AI-Resume-Screener/
  23KE1A093.py 
  README.md
 
-
-## Installation
-
-1. Clone the repository:
-
-git clone https://github.com/your-username/AI-Resume-Screener.git
-cd AI-Resume-Screener
-
-2. Install dependencies:
-
-pip install scikit-learn
-
-
 ##  Usage
 
 Run the script:
